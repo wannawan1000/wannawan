@@ -3,18 +3,20 @@ venv/
 env/
 .venv/
 
-# Python 编译文件
+# 日志文件
+*.log
+
+# 环境变量（敏感信息）
+.env
+
+# 编译文件
 __pycache__/
 *.pyc
-
-# 敏感信息
-config.py
-*.secret
 
 # IDE 配置
 .vscode/
 .idea/
 
-# 临时文件
-*.log
-*.tmp
+# 生成的数据文件（可选的）
+*.xlsx
+*.csv
